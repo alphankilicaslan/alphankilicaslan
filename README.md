@@ -1,7 +1,7 @@
 # 👋 Merhaba, Ben Alphan Kılıçaslan
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=61AFEF&center=true&vCenter=true&width=620&lines=Bilgisayar+Programc%C4%B1s%C4%B1+%26+Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici;Masa%C3%BCst%C3%BC%2C+Sistem+Programlama+%26+Yapay+Zeka;AlpTogether+%7C+Merkezi+Uygulama+Da%C4%9F%C4%B1t%C4%B1m+%C4%B0stemcisi;AlpNet+Pulse+%7C+A%C4%9F%2C+Ses+%26+Sistem+Merkezi;AlphaGravity+%7C+Otonom+Yapay+Zeka+Platformu" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=61AFEF&center=true&vCenter=true&width=620&lines=Bilgisayar+Programc%C4%B1s%C4%B1+%26+Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici;Masa%C3%BCst%C3%BC%2C+Sistem+Programlama+%26+Yapay+Zeka;AlpTogether+%7C+Merkezi+Uygulama+Da%C4%9F%C4%B1t%C4%B1m+%C4%B0stemcisi;AlpNet+Pulse+%7C+A%C4%9F%2C+Ba%C4%9Flant%C4%B1+%26+Sistem+Merkezi;AlphaGravity+%7C+Otonom+Yapay+Zeka+Platformu" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
 
 * **Yapay Zeka & Akıllı Sistemler:** Yerel yapay zeka uygulamaları, sesli asistanlar, görsel bilgi haritaları ve gerçek zamanlı çeviri çözümleri.
 * **Masaüstü & Sistem Yazılımları:** Windows odaklı yüksek performanslı, akıcı ve modern arayüzlü yerli masaüstü uygulamaları.
-* **Ağ, Medya & Otomasyon:** Bağlantı optimizasyonu, gerçek zamanlı ses/medya araçları ve donanım dostu sistem yardımcıları.
+* **Ağ, Sistem & Otomasyon:** Bağlantı optimizasyonu, düşük gecikmeli ağ analizi ve donanım dostu sistem yardımcıları.
 * **Finansal & İş Çözümleri:** Yerel gizlilik odaklı gelir-gider analitiği, nakit akışı ve karar destek yazılımları.
 
 ---
@@ -38,7 +38,7 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
 | Uygulama | Özet | Kategori | İndirme |
 | :--- | :--- | :--- | :---: |
 | <img src="assets/alptogether_logo_pink.png" width="20" align="absmiddle" />&nbsp;**[AlpTogether](https://github.com/alphankilicaslan/AlpTogether)** | Tüm Alp yazılımları için merkezi kurulum ve güncelleme istemcisi | Ekosistem | [![İndir](https://img.shields.io/badge/İndir-AlpTogether.exe-FF2E93?style=flat-square)](https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe) |
-| <img src="assets/alpnet_official.png" width="20" align="absmiddle" />&nbsp;**[AlpNet&nbsp;Pulse](https://github.com/alphankilicaslan/AlpNet)** | Ağ optimizasyonu, canlı ses çevirisi, klip ve sistem takibi | Ağ & Medya | [![İndir](https://img.shields.io/badge/İndir-AlpNet.Setup.exe-0078D7?style=flat-square)](https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Setup.exe) |
+| <img src="assets/alpnet_official.png" width="20" align="absmiddle" />&nbsp;**[AlpNet&nbsp;Pulse](https://github.com/alphankilicaslan/AlpNet)** | Ağ optimizasyonu, bağlantı sağlığı analizi ve sistem takibi | Ağ & Sistem | [![İndir](https://img.shields.io/badge/İndir-AlpNet.Setup.exe-0078D7?style=flat-square)](https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Setup.exe) |
 | <img src="assets/alphagravity_official.png" width="20" align="absmiddle" />&nbsp;**[AlphaGravity](https://github.com/alphankilicaslan/AlphaGravity)** | Yerel yapay zeka, 3B bilgi haritası ve sesli etkileşim | Yapay Zeka | [![İndir](https://img.shields.io/badge/İndir-AlphaGravity.exe-FF6D00?style=flat-square)](https://github.com/alphankilicaslan/AlphaGravity/releases/latest/download/AlphaGravity.exe) |
 | <img src="assets/alpfinans_official.png" width="20" align="absmiddle" />&nbsp;**[AlpFinans](https://github.com/alphankilicaslan/AlpFinans)** | Gelir-gider takibi, vergi öngörüsü ve yerel finans desteği | Finans | [![İndir](https://img.shields.io/badge/İndir-AlpFinans.exe-00C853?style=flat-square)](https://github.com/alphankilicaslan/AlpFinans/releases/latest/download/AlpFinans.exe) |
 | <img src="assets/alplingo_official.png" width="20" align="absmiddle" />&nbsp;**[AlpLingo](https://github.com/alphankilicaslan/AlpLingo)** | Oyun ve uygulamalar için gerçek zamanlı ekran çevirici | Çeviri | [![İndir](https://img.shields.io/badge/İndir-AlpLingo.Setup.exe-7928CA?style=flat-square)](https://github.com/alphankilicaslan/AlpLingo/releases/latest/download/AlpLingo.Setup.exe) |
@@ -80,7 +80,7 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
 
 ---
 
-### <img src="assets/alpnet_official.png" width="32" align="absmiddle" /> 2. AlpNet Pulse — Ağ, Ses & Sistem Merkezi
+### <img src="assets/alpnet_official.png" width="32" align="absmiddle" /> 2. AlpNet Pulse — Ağ, Bağlantı & Sistem Merkezi
 
 <table>
   <tr>
@@ -90,13 +90,13 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
     <td valign="middle">
       <p>
         <img src="https://img.shields.io/badge/A%C4%9F%20%26%20Optimizasyon-0078D7?style=flat-square" />
-        <img src="https://img.shields.io/badge/Canl%C4%B1%20Ses%20%26%20Klip-00B894?style=flat-square" />
+        <img src="https://img.shields.io/badge/Sistem%20%26%20S%C3%BCr%C3%BCc%C3%BC%20Takibi-00B894?style=flat-square" />
         <a href="https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Setup.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpNet.Setup.exe-2ea44f?style=flat-square&logo=windows" /></a>
       </p>
-      <p><b>AlpNet Pulse</b>, oyuncular ve ileri düzey kullanıcılar için ağ optimizasyonu, bağlantı sağlığı analizi, canlı sesli çeviri ve anlık klip kaydını tek çatı altında sunan çok yönlü masaüstü aracıdır.</p>
+      <p><b>AlpNet Pulse</b>, oyuncular ve ileri düzey kullanıcılar için ağ optimizasyonu, bağlantı sağlığı analizi ve sistem takibini tek çatı altında sunan yüksek performanslı masaüstü aracıdır.</p>
       <ul>
         <li><b>Akıllı Bağlantı &amp; Gecikme Analizi:</b> Bağlantı sağlığını, aktarım hızını ve gecikmeyi tek panelden anlık takip etme.</li>
-        <li><b>Canlı Ses &amp; Anlık Klip:</b> Oyun ve görüşme sırasında gerçek zamanlı ses araçları ve sistemi yormayan klip kaydı.</li>
+        <li><b>Ağ Araçları &amp; Sürücü Kontrolü:</b> Ping/stres testleri, bağlantı araçları ve ağ sürücüsü güncellik takibi.</li>
         <li><b>Donanım &amp; Ağ Takibi:</b> Fiziksel ağ bağdaştırıcıları ve sistem durumuna hızlı erişim.</li>
       </ul>
     </td>
