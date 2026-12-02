@@ -1,7 +1,7 @@
 # 👋 Merhaba, Ben Alphan Kılıçaslan
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=61AFEF&center=true&vCenter=true&width=620&lines=Bilgisayar+Programc%C4%B1s%C4%B1+%26+Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici;Masa%C3%BCst%C3%BC%2C+Sistem+Programlama+%26+Yapay+Zeka;AlphaGravity+%7C+Otonom+Yapay+Zeka+Platformu;AlpTogether+%7C+Merkezi+Uygulama+Da%C4%9F%C4%B1t%C4%B1m+%C4%B0stemcisi;A%C4%9F%2C+Ses+Teknolojileri+%26+Finansal+%C3%87%C3%B6z%C3%BCmler" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=61AFEF&center=true&vCenter=true&width=620&lines=Bilgisayar+Programc%C4%B1s%C4%B1+%26+Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici;Masa%C3%BCst%C3%BC%2C+Sistem+Programlama+%26+Yapay+Zeka;AlpTogether+%7C+Merkezi+Uygulama+Da%C4%9F%C4%B1t%C4%B1m+%C4%B0stemcisi;AlpNet+Pulse+%7C+A%C4%9F%2C+Ses+%26+Sistem+Merkezi;AlphaGravity+%7C+Otonom+Yapay+Zeka+Platformu" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -38,18 +38,80 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
 | Uygulama | Özet | Kategori | İndirme |
 | :--- | :--- | :--- | :---: |
 | <img src="assets/alptogether_logo_pink.png" width="20" align="absmiddle" />&nbsp;**[AlpTogether](https://github.com/alphankilicaslan/AlpTogether)** | Tüm Alp yazılımları için merkezi kurulum ve güncelleme istemcisi | Ekosistem | [![İndir](https://img.shields.io/badge/İndir-AlpTogether.exe-FF2E93?style=flat-square)](https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe) |
+| <img src="assets/alpnet_official.png" width="20" align="absmiddle" />&nbsp;**[AlpNet&nbsp;Pulse](https://github.com/alphankilicaslan/AlpNet)** | Ağ optimizasyonu, canlı ses çevirisi, klip ve sistem takibi | Ağ & Medya | [![İndir](https://img.shields.io/badge/İndir-AlpNet.Setup.exe-0078D7?style=flat-square)](https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Setup.exe) |
 | <img src="assets/alphagravity_official.png" width="20" align="absmiddle" />&nbsp;**[AlphaGravity](https://github.com/alphankilicaslan/AlphaGravity)** | Yerel yapay zeka, 3B bilgi haritası ve sesli etkileşim | Yapay Zeka | [![İndir](https://img.shields.io/badge/İndir-AlphaGravity.exe-FF6D00?style=flat-square)](https://github.com/alphankilicaslan/AlphaGravity/releases/latest/download/AlphaGravity.exe) |
 | <img src="assets/alpfinans_official.png" width="20" align="absmiddle" />&nbsp;**[AlpFinans](https://github.com/alphankilicaslan/AlpFinans)** | Gelir-gider takibi, vergi öngörüsü ve yerel finans desteği | Finans | [![İndir](https://img.shields.io/badge/İndir-AlpFinans.exe-00C853?style=flat-square)](https://github.com/alphankilicaslan/AlpFinans/releases/latest/download/AlpFinans.exe) |
-| <img src="assets/alpnet_official.png" width="20" align="absmiddle" />&nbsp;**[AlpNet&nbsp;Pulse](https://github.com/alphankilicaslan/AlpNet)** | Ağ optimizasyonu, canlı ses çevirisi, klip ve sistem takibi | Ağ & Medya | [![İndir](https://img.shields.io/badge/İndir-AlpNet.Setup.exe-0078D7?style=flat-square)](https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Setup.exe) |
 | <img src="assets/alplingo_official.png" width="20" align="absmiddle" />&nbsp;**[AlpLingo](https://github.com/alphankilicaslan/AlpLingo)** | Oyun ve uygulamalar için gerçek zamanlı ekran çevirici | Çeviri | [![İndir](https://img.shields.io/badge/İndir-AlpLingo.Setup.exe-7928CA?style=flat-square)](https://github.com/alphankilicaslan/AlpLingo/releases/latest/download/AlpLingo.Setup.exe) |
-| <img src="assets/alprust_official.png" width="20" align="absmiddle" />&nbsp;**[AlpRust+](https://github.com/alphankilicaslan/AlpRustPlus)** | Rust+ akıllı cihaz, kamera ve anlık baskın alarm merkezi | Otomasyon | [![İndir](https://img.shields.io/badge/İndir-AlpRust+.exe-CD412B?style=flat-square)](https://github.com/alphankilicaslan/AlpRustPlus/releases/latest/download/AlpRust+.exe) |
 | <img src="assets/jarvisanti_official.png" width="20" align="absmiddle" />&nbsp;**[JarvisAnti](https://github.com/alphankilicaslan/JarvisAnti)** | 7/24 çevrimdışı ses tonu algılayıcı ve sesli asistan köprüsü | Sesli Asistan | [![İndir](https://img.shields.io/badge/İndir-JarvisAnti.exe-2563EB?style=flat-square)](https://github.com/alphankilicaslan/JarvisAnti/releases/latest/download/JarvisAnti.exe) |
+| <img src="assets/alprust_official.png" width="20" align="absmiddle" />&nbsp;**[AlpRust+](https://github.com/alphankilicaslan/AlpRustPlus)** | Rust+ akıllı cihaz, kamera ve anlık baskın alarm merkezi | Otomasyon | [![İndir](https://img.shields.io/badge/İndir-AlpRust+.exe-CD412B?style=flat-square)](https://github.com/alphankilicaslan/AlpRustPlus/releases/latest/download/AlpRust+.exe) |
 
 ---
 
 ## 🔬 Uygulama Vitrini & Öne Çıkan Sistemler
 
-### <img src="assets/alphagravity_official.png" width="32" align="absmiddle" /> AlphaGravity — Yerel Yapay Zeka & 3B Bilgi Platformu
+### <img src="assets/alptogether_logo_pink.png" width="32" align="absmiddle" /> 1. AlpTogether — Merkezi Ekosistem İstemcisi
+
+<table>
+  <tr>
+    <td width="110" align="center" valign="middle">
+      <img src="assets/alptogether_logo_pink.png" alt="AlpTogether Logo" width="84" />
+    </td>
+    <td valign="middle">
+      <p>
+        <img src="https://img.shields.io/badge/Ekosistem%20Launcher-FF2E93?style=flat-square" />
+        <img src="https://img.shields.io/badge/Tek%20T%C4%B1kla%20Kurulum%20%26%20Onar%C4%B1m-00B8D9?style=flat-square" />
+        <a href="https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpTogether.exe-2ea44f?style=flat-square&logo=windows" /></a>
+      </p>
+      <p><b>AlpTogether</b>, tüm Alp yazılımlarını tek bir modern merkezden indiren, güncelleyen, doğrulayan ve yöneten birleşik masaüstü istemcisidir.</p>
+      <ul>
+        <li><b>Merkezi Kütüphane:</b> Tüm uygulamaları tek arayüzden takip etme, tek tıkla kurma ve güncel tutma.</li>
+        <li><b>Akıllı Doğrulama &amp; Onarım:</b> Eksik veya bozuk kurulum dosyalarını sıfırdan uğraşmadan otomatik onarma.</li>
+        <li><b>Hızlı Geri Bildirim:</b> Uygulama içi doğrudan destek ve sorun bildirim deneyimi.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/alptogether_ui.png" alt="AlpTogether Uygulama İçi Görünümü" width="94%" />
+  <br/>
+  <sub><b>AlpTogether — Birleşik Ekosistem Kütüphanesi &amp; Yönetim Arayüzü</b></sub>
+</p>
+
+---
+
+### <img src="assets/alpnet_official.png" width="32" align="absmiddle" /> 2. AlpNet Pulse — Ağ, Ses & Sistem Merkezi
+
+<table>
+  <tr>
+    <td width="110" align="center" valign="middle">
+      <img src="assets/alpnet_official.png" alt="AlpNet Pulse Logo" width="84" />
+    </td>
+    <td valign="middle">
+      <p>
+        <img src="https://img.shields.io/badge/A%C4%9F%20%26%20Optimizasyon-0078D7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Canl%C4%B1%20Ses%20%26%20Klip-00B894?style=flat-square" />
+        <a href="https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Setup.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpNet.Setup.exe-2ea44f?style=flat-square&logo=windows" /></a>
+      </p>
+      <p><b>AlpNet Pulse</b>, oyuncular ve ileri düzey kullanıcılar için ağ optimizasyonu, bağlantı sağlığı analizi, canlı sesli çeviri ve anlık klip kaydını tek çatı altında sunan çok yönlü masaüstü aracıdır.</p>
+      <ul>
+        <li><b>Akıllı Bağlantı &amp; Gecikme Analizi:</b> Bağlantı sağlığını, aktarım hızını ve gecikmeyi tek panelden anlık takip etme.</li>
+        <li><b>Canlı Ses &amp; Anlık Klip:</b> Oyun ve görüşme sırasında gerçek zamanlı ses araçları ve sistemi yormayan klip kaydı.</li>
+        <li><b>Donanım &amp; Ağ Takibi:</b> Fiziksel ağ bağdaştırıcıları ve sistem durumuna hızlı erişim.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/alpnet_ui.png" alt="AlpNet Pulse Gösterge Paneli" width="94%" />
+  <br/>
+  <sub><b>AlpNet Pulse — Gösterge Paneli &amp; Bağlantı Analizi</b></sub>
+</p>
+
+---
+
+### <img src="assets/alphagravity_official.png" width="32" align="absmiddle" /> 3. AlphaGravity — Yerel Yapay Zeka & 3B Bilgi Platformu
 
 <table>
   <tr>
@@ -58,7 +120,7 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
     </td>
     <td valign="middle">
       <p>
-        <img src="https://img.shields.io/badge/Amiral%20Gemisi-FF6D00?style=flat-square" />
+        <img src="https://img.shields.io/badge/Yapay%20Zeka-FF6D00?style=flat-square" />
         <img src="https://img.shields.io/badge/3D%20Bilgi%20Haritas%C4%B1-00C853?style=flat-square" />
         <img src="https://img.shields.io/badge/Tam%20Yerel%20Gizlilik-6C5CE7?style=flat-square" />
         <a href="https://github.com/alphankilicaslan/AlphaGravity/releases/latest/download/AlphaGravity.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlphaGravity.exe-2ea44f?style=flat-square&logo=windows" /></a>
@@ -92,32 +154,38 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
 
 ---
 
-### <img src="assets/alptogether_logo_pink.png" width="32" align="absmiddle" /> AlpTogether — Merkezi Ekosistem İstemcisi
+### <img src="assets/alpfinans_official.png" width="32" align="absmiddle" /> 4. AlpFinans — Yerel Finans & Vergi Analitiği
 
 <table>
   <tr>
     <td width="110" align="center" valign="middle">
-      <img src="assets/alptogether_logo_pink.png" alt="AlpTogether Logo" width="84" />
+      <img src="assets/alpfinans_official.png" alt="AlpFinans Logo" width="84" />
     </td>
     <td valign="middle">
       <p>
-        <img src="https://img.shields.io/badge/Ekosistem%20Launcher-FF2E93?style=flat-square" />
-        <img src="https://img.shields.io/badge/Tek%20T%C4%B1kla%20Kurulum%20%26%20Onar%C4%B1m-00B8D9?style=flat-square" />
-        <a href="https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpTogether.exe-2ea44f?style=flat-square&logo=windows" /></a>
+        <img src="https://img.shields.io/badge/Finans%20%26%20Analitik-00C853?style=flat-square" />
+        <img src="https://img.shields.io/badge/%25100%20Yerel%20Gizlilik-0F766E?style=flat-square" />
+        <a href="https://github.com/alphankilicaslan/AlpFinans/releases/latest/download/AlpFinans.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpFinans.exe-2ea44f?style=flat-square&logo=windows" /></a>
       </p>
-      <p><b>AlpTogether</b>, tüm Alp yazılımlarını tek bir modern merkezden indiren, güncelleyen, doğrulayan ve yöneten birleşik masaüstü istemcisidir.</p>
+      <p><b>AlpFinans</b>, gelir, gider ve dönemsel vergi etkilerini tek ekranda birleştirerek gerçek net kârı ve nakit akışını öngörmeyi kolaylaştıran yerel masaüstü finans yönetim asistanıdır.</p>
       <ul>
-        <li><b>Merkezi Kütüphane:</b> Tüm uygulamaları tek arayüzden takip etme, tek tıkla kurma ve güncel tutma.</li>
-        <li><b>Akıllı Doğrulama &amp; Onarım:</b> Eksik veya bozuk kurulum dosyalarını sıfırdan uğraşmadan otomatik onarma.</li>
-        <li><b>Hızlı Geri Bildirim:</b> Uygulama içi doğrudan destek ve sorun bildirim deneyimi.</li>
+        <li><b>Net Kâr Görünürlüğü:</b> Brüt kazanç yerine cebe kalan gerçek harcanabilir tutarı net biçimde takip etme.</li>
+        <li><b>Öngörü &amp; Ödeme Planlaması:</b> Dönemsel vergi yükünü, gider etkisini ve ödeme takvimini önceden görme.</li>
+        <li><b>%100 Yerel Gizlilik:</b> Tüm finansal kayıtlar buluta gönderilmeden yalnızca kendi cihazınızda saklanır.</li>
       </ul>
     </td>
   </tr>
 </table>
 
+<p align="center">
+  <img src="assets/alpfinans_ui.png" alt="AlpFinans Ana Sayfa Görünümü" width="94%" />
+  <br/>
+  <sub><b>AlpFinans — Genel Bakış &amp; Finansal Analiz Paneli</b><br/><i>Not: Ekran görüntüsü test verileriyle çekilmiştir.</i></sub>
+</p>
+
 ---
 
-### <img src="assets/alplingo_official.png" width="32" align="absmiddle" /> AlpLingo — Gerçek Zamanlı Ekran & Oyun Çevirici
+### <img src="assets/alplingo_official.png" width="32" align="absmiddle" /> 5. AlpLingo — Gerçek Zamanlı Ekran & Oyun Çevirici
 
 <table>
   <tr>
@@ -147,7 +215,7 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
 
 ---
 
-### <img src="assets/jarvisanti_official.png" width="32" align="absmiddle" /> JarvisAnti — Çevrimdışı Sesli Uyandırma & Asistan Köprüsü
+### <img src="assets/jarvisanti_official.png" width="32" align="absmiddle" /> 6. JarvisAnti — Çevrimdışı Sesli Uyandırma & Asistan Köprüsü
 
 <table>
   <tr>
@@ -177,7 +245,7 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
 
 ---
 
-### <img src="assets/alprust_official.png" width="32" align="absmiddle" /> AlpRust+ — Masaüstü Rust+ Kontrol & Alarm Merkezi
+### <img src="assets/alprust_official.png" width="32" align="absmiddle" /> 7. AlpRust+ — Masaüstü Rust+ Kontrol & Alarm Merkezi
 
 <table>
   <tr>
@@ -201,43 +269,6 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
       <img src="assets/alprust_ui.png" alt="AlpRust+ Masaüstü Görünümü" width="100%" />
       <br/>
       <sub><b>AlpRust+ Desktop</b></sub>
-    </td>
-  </tr>
-</table>
-
----
-
-### <img src="assets/alpfinans_official.png" width="28" align="absmiddle" /> AlpFinans &nbsp;•&nbsp; <img src="assets/alpnet_official.png" width="28" align="absmiddle" /> AlpNet Pulse
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="assets/alpfinans_official.png" alt="AlpFinans Logo" width="76" /><br/>
-        <b>AlpFinans — Yerel Finans &amp; Vergi Analitiği</b><br/><br/>
-        <img src="https://img.shields.io/badge/Finans%20%26%20Analitik-00C853?style=flat-square" />
-        <a href="https://github.com/alphankilicaslan/AlpFinans/releases/latest/download/AlpFinans.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpFinans.exe-2ea44f?style=flat-square&logo=windows" /></a>
-      </p>
-      <p>Gelir, gider ve dönemsel vergi etkilerini tek ekranda birleştirerek gerçek net kârı ve nakit akışını öngörmeyi kolaylaştıran masaüstü finans asistanı.</p>
-      <ul>
-        <li><b>Net Kâr Görünürlüğü:</b> Harcanabilir gerçek tutarı net biçimde takip etme.</li>
-        <li><b>Öngörü &amp; Planlama:</b> Gelecek dönem nakit akışı ve vergi yükünü önceden görme.</li>
-        <li><b>%100 Yerel Gizlilik:</b> Tüm kayıtlar yalnızca kendi cihazınızda saklanır.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="assets/alpnet_official.png" alt="AlpNet Pulse Logo" width="76" /><br/>
-        <b>AlpNet Pulse — Ağ, Ses &amp; Sistem Merkezi</b><br/><br/>
-        <img src="https://img.shields.io/badge/A%C4%9F%20%26%20Medya-0078D7?style=flat-square" />
-        <a href="https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Setup.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpNet.Setup.exe-2ea44f?style=flat-square&logo=windows" /></a>
-      </p>
-      <p>Oyuncular ve ileri düzey kullanıcılar için ağ optimizasyonu, canlı sesli çeviri, anlık klip yakalama ve donanım takibini tek çatıda sunan yardımcı araç.</p>
-      <ul>
-        <li><b>Akıllı Bağlantı Yönetimi:</b> Daha kararlı ve düşük gecikmeli ağ deneyimi.</li>
-        <li><b>Canlı Ses &amp; Anlık Klip:</b> Gerçek zamanlı sesli çeviri ve sistemi yormayan klip kaydı.</li>
-        <li><b>Sistem Takibi:</b> Donanım ve bağlantı durumunu tek panelden anlık izleme.</li>
-      </ul>
     </td>
   </tr>
 </table>
