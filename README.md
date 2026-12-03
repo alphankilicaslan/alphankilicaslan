@@ -46,6 +46,8 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
 | <a href="https://github.com/alphankilicaslan/AlpLingo"><img src="assets/alplingo_official.png" width="18" align="absmiddle" alt="AlpLingo" />&nbsp;<b>AlpLingo</b></a> | Oyun ve uygulamalar için gerçek zamanlı ekran çevirici | Çeviri | [![İndir](https://img.shields.io/badge/İndir-AlpLingo.exe-7928CA?style=flat-square)](https://github.com/alphankilicaslan/AlpLingo/releases/latest/download/AlpLingo.exe) |
 | <a href="https://github.com/alphankilicaslan/JarvisAnti"><img src="assets/jarvisanti_official.png" width="18" align="absmiddle" alt="JarvisAnti" />&nbsp;<b>JarvisAnti</b></a> | 7/24 çevrimdışı ses tonu algılayıcı ve sesli asistan köprüsü | Sesli Asistan | [![İndir](https://img.shields.io/badge/İndir-JarvisAnti.exe-2563EB?style=flat-square)](https://github.com/alphankilicaslan/JarvisAnti/releases/latest/download/JarvisAnti.exe) |
 | <a href="https://github.com/alphankilicaslan/AlpRustPlus"><img src="assets/alprust_official.png" width="18" align="absmiddle" alt="AlpRust+" />&nbsp;<b>AlpRust+</b></a> | Rust+ akıllı cihaz, kamera ve anlık baskın alarm merkezi | Otomasyon | [![İndir](https://img.shields.io/badge/İndir-AlpRust+.exe-CD412B?style=flat-square)](https://github.com/alphankilicaslan/AlpRustPlus/releases/latest/download/AlpRust+.exe) |
+| <a href="https://github.com/alphankilicaslan/AlpGesture"><img src="assets/alpgesture_official.png" width="18" align="absmiddle" alt="AlpGesture" />&nbsp;<b>AlpGesture</b></a> | 60 FPS el hareketi otomasyonu, hava faresi ve 3D/2D hologram | Yapay Zeka & Otomasyon | [![İndir](https://img.shields.io/badge/İndir-AlpGesture.exe-00D2FF?style=flat-square)](https://github.com/alphankilicaslan/AlpGesture/releases/latest/download/AlpGesture.exe) |
+| <a href="https://github.com/alphankilicaslan/AlpHandsVR"><img src="assets/alphandsvr_official.png" width="18" align="absmiddle" alt="AlpHands VR" />&nbsp;<b>AlpHands&nbsp;VR</b></a> | Gerçek zamanlı 3D çok oyunculu el takibi ve bulut VR oyunu | Oyun & VR | [![İndir](https://img.shields.io/badge/İndir-AlpHandsVR.exe-10B981?style=flat-square)](https://github.com/alphankilicaslan/AlpHandsVR/releases/latest/download/AlpHandsVR.exe) |
 
 ---
 
@@ -308,6 +310,76 @@ Geliştirdiğim projelerde teorik yaklaşımlardan ziyade; **yüksek performansa
       </a>
       <br/>
       <sub><b><a href="https://github.com/alphankilicaslan/AlpRustPlus">AlpRust+</a> Desktop</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### <a href="https://github.com/alphankilicaslan/AlpGesture"><img src="assets/alpgesture_official.png" width="32" align="absmiddle" alt="AlpGesture" />&nbsp;8. AlpGesture — Iron Man El Hareketi Otomasyonu & Hologram Stüdyosu</a>
+
+<table>
+  <tr>
+    <td width="54%" valign="middle">
+      <p>
+        <a href="https://github.com/alphankilicaslan/AlpGesture">
+          <img src="assets/alpgesture_official.png" alt="AlpGesture Logo" width="60" />
+        </a>
+      </p>
+      <p>
+        <a href="https://github.com/alphankilicaslan/AlpGesture"><img src="https://img.shields.io/badge/Detayl%C4%B1%20%C4%B0ncele-AlpGesture-181717?style=flat-square&logo=github" alt="AlpGesture Sayfası" /></a>
+        <img src="https://img.shields.io/badge/60%20FPS%20El%20Takibi-00D2FF?style=flat-square" />
+        <img src="https://img.shields.io/badge/Hava%20Faresi%20%26%20Hologram-0EA5E9?style=flat-square" />
+        <a href="https://github.com/alphankilicaslan/AlpGesture/releases/latest/download/AlpGesture.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpGesture.exe-2ea44f?style=flat-square&logo=windows" /></a>
+      </p>
+      <p><b><a href="https://github.com/alphankilicaslan/AlpGesture">AlpGesture</a></b>, web kamerasını gerçek zamanlı Iron Man el kumandasına dönüştüren; uygulama bazlı otomasyonlar, hava faresi (Air Mouse) ve 3D/2D hologram kontrolü sunan masaüstü yazılımıdır.</p>
+      <ul>
+        <li><b>Kesintisiz El Takibi:</b> MediaPipe <code>RunningMode.VIDEO</code> ve akıllı kimlik kilitleme ile düşük ışıkta bile kararlı çift el takibi.</li>
+        <li><b>Hava Faresi &amp; Özel Hareket Eğitimi:</b> One-Euro filtresi ile titreşimsiz imleç kontrolü ve kendi pozlarınızı kaydetme.</li>
+        <li><b>3D/2D Hologram Stüdyosu:</b> Modelleri ve görselleri iki elle döndürme, büyütme ve uzayda yönetme.</li>
+      </ul>
+    </td>
+    <td width="46%" align="center" valign="middle">
+      <a href="https://github.com/alphankilicaslan/AlpGesture">
+        <img src="assets/alpgesture_ui.png" alt="AlpGesture Arayüzü" width="100%" />
+      </a>
+      <br/>
+      <sub><b><a href="https://github.com/alphankilicaslan/AlpGesture">AlpGesture</a> Stüdyo &amp; Otomasyon Paneli</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### <a href="https://github.com/alphankilicaslan/AlpHandsVR"><img src="assets/alphandsvr_official.png" width="32" align="absmiddle" alt="AlpHands VR" />&nbsp;9. AlpHands VR — Çok Oyunculu 3D El Takibi & Bulut VR Oyunu</a>
+
+<table>
+  <tr>
+    <td width="54%" valign="middle">
+      <p>
+        <a href="https://github.com/alphankilicaslan/AlpHandsVR">
+          <img src="assets/alphandsvr_official.png" alt="AlpHands VR Logo" width="60" />
+        </a>
+      </p>
+      <p>
+        <a href="https://github.com/alphankilicaslan/AlpHandsVR"><img src="https://img.shields.io/badge/Detayl%C4%B1%20%C4%B0ncele-AlpHands%20VR-181717?style=flat-square&logo=github" alt="AlpHands VR Sayfası" /></a>
+        <a href="https://alphands-vr.alphankilicaslan.workers.dev"><img src="https://img.shields.io/badge/Taray%C4%B1c%C4%B1da%20Oyna-Canl%C4%B1%20Sunucu-10B981?style=flat-square" alt="Canlı Sunucu" /></a>
+        <img src="https://img.shields.io/badge/3D%20El%20IK%20%26%20Multiplayer-0284C7?style=flat-square" />
+        <a href="https://github.com/alphankilicaslan/AlpHandsVR/releases/latest/download/AlpHandsVR.exe"><img src="https://img.shields.io/badge/%C4%B0ndir-AlpHandsVR.exe-2ea44f?style=flat-square&logo=windows" /></a>
+      </p>
+      <p><b><a href="https://github.com/alphankilicaslan/AlpHandsVR">AlpHands VR</a></b>, web kamerasıyla 21 eklemli 3D el iskeleti ve 2 kemikli kol IK mekaniği sunan; CGNAT engeli olmadan Cloudflare Workers + Durable Objects üzerinde 7/24 çalışan çok oyunculu 3D VR sosyal oyunudur.</p>
+      <ul>
+        <li><b>CGNAT'sız Ücretsiz Bulut Sunucu:</b> Arkadaşlarınızla port açmadan doğrudan oda koduyla anında buluşma.</li>
+        <li><b>Gerçekçi El &amp; Kol Fiziği:</b> Pinhole derinlik kalibrasyonu, anatomik kemik kilidi ve 3D metrik kıstırma algılama.</li>
+        <li><b>AlpTogether Entegrasyonu:</b> Masaüstü istemcisi HWID yetkilendirmesi ve otomatik güncelleme ile senkronize çalışır.</li>
+      </ul>
+    </td>
+    <td width="46%" align="center" valign="middle">
+      <a href="https://github.com/alphankilicaslan/AlpHandsVR">
+        <img src="assets/alphandsvr_ui.png" alt="AlpHands VR Oyun İçi Görünüm" width="100%" />
+      </a>
+      <br/>
+      <sub><b><a href="https://github.com/alphankilicaslan/AlpHandsVR">AlpHands VR</a> — 3D Çok Oyunculu Meydan</b></sub>
     </td>
   </tr>
 </table>
